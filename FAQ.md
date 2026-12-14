@@ -168,7 +168,7 @@ Host tfpool21
 ```
 Then, when you select tfpool21, it will first connect to login and then to tfpool21, hence will ask for the password twice.
 
-This is required when running jupyter notebook that requires libraries that are not installed on the login node (exercise 07).
+This is required when running jupyter notebooks that need libraries which are not installed on the login node (for example Open3D).
 
 ### Tensorboard visualization in vscode
 

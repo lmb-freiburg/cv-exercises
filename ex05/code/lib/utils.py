@@ -321,7 +321,7 @@ def warp(
 
     if offset is not None:
         h_out, w_out = offset.shape[-2:]
-        device = x.get_device()
+        device = x.device
 
         # create a grid to sample from input image x
         yy, xx = torch.meshgrid(
